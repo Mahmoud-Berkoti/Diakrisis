@@ -3,6 +3,7 @@
 import json
 from pathlib import Path
 
+from .batch_journal import predict_batches
 from .data_validation import load_rows, select_groups
 from .metrics import summarize_predictions
 from .model_loader import (
@@ -15,6 +16,7 @@ from .model_loader import (
     write_json,
 )
 from .prompt_serializer import prompt, prompt_digest
+from .statistics import evaluation_ids_sha256
 
 
 def generate_batch(model, tokenizer, device, rows, cfg, structured):
@@ -106,13 +108,23 @@ def evaluate(arm, split, config, seed=11, **overrides):
     if split not in ("val", "test_clean", "test_seen", "test_ood"):
         raise ValueError("Evaluation expects a named frozen validation or test partition")
     cfg = resolve_config(config, **overrides)
-    if cfg.get("limit") and cfg["profile"] == "full":
+    if cfg.get("limit") is not None and cfg["profile"] == "full":
         raise ValueError("Specify profile=pilot for capped evaluations")
-    rows = select_groups(load_rows(cfg["data_dir"], split), cfg.get("limit"), seed)
+    selection_seed = cfg.get("evaluation_seed")
+    if selection_seed is None:
+        selection_seed = seed  # Reproduce legacy capped runs when no selection seed is set.
+    population = load_rows(cfg["data_dir"], split)
+    rows = select_groups(population, cfg.get("limit"), selection_seed)
     if not rows:
         raise ValueError("Empty evaluation after group sampling")
     identity = data_identity(cfg, split)
-    with experiment(cfg, "evaluate", arm, seed, split=split, **identity) as (folder, run):
+    runtime_files = ("evaluate.py", "model_loader.py", "prompt_serializer.py", "batch_journal.py")
+    source_hashes = {name: sha256(Path(__file__).with_name(name)) for name in runtime_files}
+    with experiment(cfg, "evaluate", arm, seed, split=split, **identity,
+                    evaluation_seed=selection_seed, population_examples=len(population),
+                    entire_partition=len(rows) == len(population),
+                    evaluation_ids_sha256=evaluation_ids_sha256(rows),
+                    inference_source_sha256=source_hashes) as (folder, run):
         session = EvaluationSession(arm, cfg, seed)
         if session.adapter_manifest is not None:
             train = session.adapter_manifest
@@ -121,7 +133,8 @@ def evaluate(arm, split, config, seed=11, **overrides):
                     "Evaluation data and adapter train data use different frozen manifests"
                 )
             run.update(
-                training_run_id=train["run_id"], checkpoint_sha256=train["checkpoint_sha256"]
+                training_run_id=train["run_id"], checkpoint_sha256=train["checkpoint_sha256"],
+                training_profile=train["profile"],
             )
         batch = int(cfg["inference_batch_size"])
         if batch < 1:
@@ -129,11 +142,16 @@ def evaluate(arm, split, config, seed=11, **overrides):
         records = []
         path = Path(folder) / "predictions.jsonl"
         with path.open("x", encoding="utf-8") as handle:
-            for i in range(0, len(rows), batch):
-                preds = session.predict_many(rows[i : i + batch])
-                records.extend(preds)
-                for p in preds:
-                    handle.write(json.dumps(p, ensure_ascii=False) + "\n")
+            for inputs, predictions in predict_batches(session, rows, batch, run):
+                for case, prediction in zip(inputs, predictions, strict=True):
+                    if any(prediction.get(k) != v for k, v in case.items()):
+                        raise ValueError(f"Prediction differs from frozen case {case['id']}")
+                    if (prediction.get("arm"), prediction.get("seed")) != (arm, seed):
+                        raise ValueError(f"Prediction has the wrong evaluation identity: {case['id']}")
+                    if not isinstance(prediction.get("raw_output"), str):
+                        raise ValueError(f"Missing raw model output for {case['id']}")
+                    handle.write(json.dumps(prediction, ensure_ascii=False) + "\n")
+                    records.append(prediction)
                 handle.flush()
         summary = summarize_predictions(records)
         write_json(folder / "summary.json", summary)

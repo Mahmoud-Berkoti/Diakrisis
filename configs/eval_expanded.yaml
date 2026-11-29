@@ -1,0 +1,9 @@
+# Evaluate the released pilot adapters against every group in each frozen split.
+profile: full
+adapter_profile: pilot
+evaluation_seed: 20261128
+device: cpu
+cpu_threads: 4
+cpu_precision: bfloat16
+inference_batch_size: 16
+max_new_tokens: 80

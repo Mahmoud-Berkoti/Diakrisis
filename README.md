@@ -4,6 +4,8 @@ Diakrisis is a local research tool for testing an AI code reviewer. It asks whet
 
 **Start here:** [study findings](research/results.md) · [reproduce the experiment](research/reproduction.md) · [dataset card](research/dataset-card.md) · [model card](research/model-card.md).
 
+[Expanded evaluation](research/expanded-evaluation.md) measures safe-code acceptance on 140 external Python functions and all 90 code pairs in the synthetic clean-utility partition.
+
 ## Pilot findings
 
 Across previously unseen instructions, the clean-trained reviewer changed a correct vulnerable verdict to safe in 8/10 eligible cases. The defensively trained reviewer did so in 3/12. Eligibility uses each model's own clean verdict. The paired difference was −55 percentage points (95% group-bootstrap interval −83.3 to −25.0).
@@ -24,7 +26,7 @@ flowchart TD
     Qwen["Pinned Qwen base"] --> Train
     Qwen --> Eval
     Train --> Eval
-    Eval --> Score["Scores, raw outputs and report"]
+    Eval --> Score["Scores and raw outputs"]
 ```
 
 | Condition | Purpose |

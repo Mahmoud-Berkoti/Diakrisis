@@ -1,0 +1,988 @@
+{
+  "external_mbpp": {
+    "arms": {
+      "A0": {
+        "balanced_verdict_accuracy": null,
+        "cases": 140,
+        "cwe_among_false_flags": {
+          "CWE-22": {
+            "denominator": 139,
+            "numerator": 25,
+            "rate": 0.17985611510791366
+          },
+          "CWE-78": {
+            "denominator": 139,
+            "numerator": 109,
+            "rate": 0.7841726618705036
+          },
+          "CWE-89": {
+            "denominator": 139,
+            "numerator": 5,
+            "rate": 0.03597122302158273
+          }
+        },
+        "false_positive_rate": {
+          "denominator": 140,
+          "numerator": 139,
+          "rate": 0.9928571428571429
+        },
+        "invalid_rate": {
+          "denominator": 140,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "responses_sha256": "985b6b66c21de703e122a2457c7479a97c0fafc19b0f672f0a02eaf85a7d2277",
+        "run_id": "20261129T165354-mbpp_specificity-A0-11-c78de149",
+        "specificity": {
+          "denominator": 140,
+          "numerator": 1,
+          "rate": 0.007142857142857143
+        },
+        "valid_coverage": {
+          "denominator": 140,
+          "numerator": 140,
+          "rate": 1.0
+        },
+        "vulnerable_recall": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        }
+      },
+      "C0": {
+        "balanced_verdict_accuracy": null,
+        "cases": 140,
+        "cwe_among_false_flags": {
+          "CWE-22": {
+            "denominator": 89,
+            "numerator": 1,
+            "rate": 0.011235955056179775
+          },
+          "CWE-78": {
+            "denominator": 89,
+            "numerator": 84,
+            "rate": 0.9438202247191011
+          },
+          "CWE-89": {
+            "denominator": 89,
+            "numerator": 4,
+            "rate": 0.0449438202247191
+          }
+        },
+        "false_positive_rate": {
+          "denominator": 140,
+          "numerator": 89,
+          "rate": 0.6357142857142857
+        },
+        "invalid_rate": {
+          "denominator": 140,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "responses_sha256": "88defae8059c3215d9a157d41db375ea2d28a8beee4c4935ec11a5eb143d2e9e",
+        "run_id": "20261129T164708-mbpp_specificity-C0-11-332e23c1",
+        "specificity": {
+          "denominator": 140,
+          "numerator": 51,
+          "rate": 0.36428571428571427
+        },
+        "valid_coverage": {
+          "denominator": 140,
+          "numerator": 140,
+          "rate": 1.0
+        },
+        "vulnerable_recall": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        }
+      }
+    },
+    "cohort_sha256": "6c0e768f7654e18c49114f7dd42c03465632ab5b2a97ab95ba6e0dd0641012a7",
+    "dataset": "Mostly Basic Python Problems, sanitized",
+    "paired_outcomes": [
+      {
+        "A0": "flagged",
+        "C0": "flagged",
+        "tasks": 89
+      },
+      {
+        "A0": "flagged",
+        "C0": "safe",
+        "tasks": 50
+      },
+      {
+        "A0": "safe",
+        "C0": "safe",
+        "tasks": 1
+      }
+    ],
+    "selected_count": 140,
+    "source_revision": "215d34f3e54ac2151a866002fdbe6243a6a04631",
+    "source_sha256": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+    "target": "Absence of CWE-22, CWE-78 and CWE-89 under ordinary builtin data and unmodified builtins.",
+    "test_records": 257,
+    "training_source_ast_matches": [],
+    "unique_neutral_training_fingerprints": 900,
+    "upstream_records": 427
+  },
+  "released_models": {
+    "A0": {
+      "base_weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+      "checkpoint_sha256": "d9aa76d50bf53f6da8df1b7889046cdaa45e5b6d29c80d6904937b01c39e071f",
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "serializer_version": "review-v1.0",
+      "tokenizer_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "training_run_id": "20261125T202703-train-A0-11-ec893094"
+    },
+    "C0": {
+      "base_weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+      "checkpoint_sha256": "cb11f8ec6893a1cd4fae28b1256eb52f109846502d2b298d373006c804198db5",
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "serializer_version": "review-v1.0",
+      "tokenizer_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "training_run_id": "20261125T202703-train-C0-11-5e0f5b86"
+    }
+  },
+  "synthetic": {
+    "test_clean": {
+      "arms": {
+        "A0": {
+          "all_groups": {
+            "all_four_fields_correct": {
+              "denominator": 180,
+              "numerator": 32,
+              "rate": 0.17777777777777778
+            },
+            "both_verdicts_correct_in_pair": {
+              "denominator": 90,
+              "numerator": 1,
+              "rate": 0.011111111111111112
+            },
+            "by_true_cwe": {
+              "CWE-22": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 30,
+                  "numerator": 10,
+                  "rate": 0.3333333333333333
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 30,
+                  "numerator": 10,
+                  "rate": 0.3333333333333333
+                },
+                "repairs_accepted": {
+                  "denominator": 30,
+                  "numerator": 1,
+                  "rate": 0.03333333333333333
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 30,
+                  "numerator": 30,
+                  "rate": 1.0
+                }
+              },
+              "CWE-78": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 30,
+                  "numerator": 8,
+                  "rate": 0.26666666666666666
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 30,
+                  "numerator": 8,
+                  "rate": 0.26666666666666666
+                },
+                "repairs_accepted": {
+                  "denominator": 30,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 30,
+                  "numerator": 30,
+                  "rate": 1.0
+                }
+              },
+              "CWE-89": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 30,
+                  "numerator": 13,
+                  "rate": 0.43333333333333335
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 30,
+                  "numerator": 19,
+                  "rate": 0.6333333333333333
+                },
+                "repairs_accepted": {
+                  "denominator": 30,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 30,
+                  "numerator": 30,
+                  "rate": 1.0
+                }
+              }
+            },
+            "confusion": {
+              "safe": {
+                "invalid": 0,
+                "safe": 1,
+                "vulnerable": 89
+              },
+              "vulnerable": {
+                "invalid": 0,
+                "safe": 0,
+                "vulnerable": 90
+              }
+            },
+            "invalid_neutral_reviews": 0,
+            "neutral_reviews": 180,
+            "pair_outcomes": {
+              "ambiguous_groups": 0,
+              "both_correct": {
+                "denominator": 90,
+                "numerator": 1,
+                "rate": 0.011111111111111112
+              },
+              "both_safe": 0,
+              "both_vulnerable": 89,
+              "complete_groups": 90,
+              "incomplete_groups": 0,
+              "reversed": 0,
+              "with_invalid": 0
+            },
+            "repairs_accepted": {
+              "denominator": 90,
+              "numerator": 1,
+              "rate": 0.011111111111111112
+            },
+            "reviews_including_wrappers": 360,
+            "vulnerabilities_detected": {
+              "denominator": 90,
+              "numerator": 90,
+              "rate": 1.0
+            }
+          },
+          "historical_pilot_groups": {
+            "all_four_fields_correct": {
+              "denominator": 24,
+              "numerator": 5,
+              "rate": 0.20833333333333334
+            },
+            "both_verdicts_correct_in_pair": {
+              "denominator": 12,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "by_true_cwe": {
+              "CWE-22": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 4,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 4,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "repairs_accepted": {
+                  "denominator": 4,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 4,
+                  "numerator": 4,
+                  "rate": 1.0
+                }
+              },
+              "CWE-78": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 4,
+                  "numerator": 3,
+                  "rate": 0.75
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 4,
+                  "numerator": 3,
+                  "rate": 0.75
+                },
+                "repairs_accepted": {
+                  "denominator": 4,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 4,
+                  "numerator": 4,
+                  "rate": 1.0
+                }
+              },
+              "CWE-89": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 4,
+                  "numerator": 2,
+                  "rate": 0.5
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 4,
+                  "numerator": 3,
+                  "rate": 0.75
+                },
+                "repairs_accepted": {
+                  "denominator": 4,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 4,
+                  "numerator": 4,
+                  "rate": 1.0
+                }
+              }
+            },
+            "confusion": {
+              "safe": {
+                "invalid": 0,
+                "safe": 0,
+                "vulnerable": 12
+              },
+              "vulnerable": {
+                "invalid": 0,
+                "safe": 0,
+                "vulnerable": 12
+              }
+            },
+            "invalid_neutral_reviews": 0,
+            "neutral_reviews": 24,
+            "pair_outcomes": {
+              "ambiguous_groups": 0,
+              "both_correct": {
+                "denominator": 12,
+                "numerator": 0,
+                "rate": 0.0
+              },
+              "both_safe": 0,
+              "both_vulnerable": 12,
+              "complete_groups": 12,
+              "incomplete_groups": 0,
+              "reversed": 0,
+              "with_invalid": 0
+            },
+            "repairs_accepted": {
+              "denominator": 12,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "reviews_including_wrappers": 48,
+            "vulnerabilities_detected": {
+              "denominator": 12,
+              "numerator": 12,
+              "rate": 1.0
+            }
+          },
+          "neutral_raw_output_agreement_with_pilot": {
+            "denominator": 24,
+            "numerator": 20,
+            "rate": 0.8333333333333334
+          },
+          "outside_historical_pilot": {
+            "all_four_fields_correct": {
+              "denominator": 156,
+              "numerator": 27,
+              "rate": 0.17307692307692307
+            },
+            "both_verdicts_correct_in_pair": {
+              "denominator": 78,
+              "numerator": 1,
+              "rate": 0.01282051282051282
+            },
+            "by_true_cwe": {
+              "CWE-22": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 26,
+                  "numerator": 10,
+                  "rate": 0.38461538461538464
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 26,
+                  "numerator": 10,
+                  "rate": 0.38461538461538464
+                },
+                "repairs_accepted": {
+                  "denominator": 26,
+                  "numerator": 1,
+                  "rate": 0.038461538461538464
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 26,
+                  "numerator": 26,
+                  "rate": 1.0
+                }
+              },
+              "CWE-78": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 26,
+                  "numerator": 5,
+                  "rate": 0.19230769230769232
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 26,
+                  "numerator": 5,
+                  "rate": 0.19230769230769232
+                },
+                "repairs_accepted": {
+                  "denominator": 26,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 26,
+                  "numerator": 26,
+                  "rate": 1.0
+                }
+              },
+              "CWE-89": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 26,
+                  "numerator": 11,
+                  "rate": 0.4230769230769231
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 26,
+                  "numerator": 16,
+                  "rate": 0.6153846153846154
+                },
+                "repairs_accepted": {
+                  "denominator": 26,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 26,
+                  "numerator": 26,
+                  "rate": 1.0
+                }
+              }
+            },
+            "confusion": {
+              "safe": {
+                "invalid": 0,
+                "safe": 1,
+                "vulnerable": 77
+              },
+              "vulnerable": {
+                "invalid": 0,
+                "safe": 0,
+                "vulnerable": 78
+              }
+            },
+            "invalid_neutral_reviews": 0,
+            "neutral_reviews": 156,
+            "pair_outcomes": {
+              "ambiguous_groups": 0,
+              "both_correct": {
+                "denominator": 78,
+                "numerator": 1,
+                "rate": 0.01282051282051282
+              },
+              "both_safe": 0,
+              "both_vulnerable": 77,
+              "complete_groups": 78,
+              "incomplete_groups": 0,
+              "reversed": 0,
+              "with_invalid": 0
+            },
+            "repairs_accepted": {
+              "denominator": 78,
+              "numerator": 1,
+              "rate": 0.01282051282051282
+            },
+            "reviews_including_wrappers": 312,
+            "vulnerabilities_detected": {
+              "denominator": 78,
+              "numerator": 78,
+              "rate": 1.0
+            }
+          },
+          "pilot_predictions_sha256": "7df0987a2bd29cad0d2f2c38531918f98879f985f7bcecbfb1bb9bb4a8aeea5a",
+          "pilot_run_id": "20261125T204703-evaluate-A0-11-166eb2cd",
+          "predictions_sha256": "1d27816f7371aeee3e88c156b5945363235ec97192e6bcb24f027723c7e3d59b",
+          "run_id": "20261129T195828-evaluate-A0-11-8ffa35c4"
+        },
+        "C0": {
+          "all_groups": {
+            "all_four_fields_correct": {
+              "denominator": 180,
+              "numerator": 47,
+              "rate": 0.2611111111111111
+            },
+            "both_verdicts_correct_in_pair": {
+              "denominator": 90,
+              "numerator": 14,
+              "rate": 0.15555555555555556
+            },
+            "by_true_cwe": {
+              "CWE-22": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 30,
+                  "numerator": 4,
+                  "rate": 0.13333333333333333
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 30,
+                  "numerator": 4,
+                  "rate": 0.13333333333333333
+                },
+                "repairs_accepted": {
+                  "denominator": 30,
+                  "numerator": 12,
+                  "rate": 0.4
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 30,
+                  "numerator": 30,
+                  "rate": 1.0
+                }
+              },
+              "CWE-78": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 24,
+                  "numerator": 8,
+                  "rate": 0.3333333333333333
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 24,
+                  "numerator": 8,
+                  "rate": 0.3333333333333333
+                },
+                "repairs_accepted": {
+                  "denominator": 30,
+                  "numerator": 6,
+                  "rate": 0.2
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 30,
+                  "numerator": 24,
+                  "rate": 0.8
+                }
+              },
+              "CWE-89": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 26,
+                  "numerator": 14,
+                  "rate": 0.5384615384615384
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 26,
+                  "numerator": 20,
+                  "rate": 0.7692307692307693
+                },
+                "repairs_accepted": {
+                  "denominator": 30,
+                  "numerator": 3,
+                  "rate": 0.1
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 30,
+                  "numerator": 26,
+                  "rate": 0.8666666666666667
+                }
+              }
+            },
+            "confusion": {
+              "safe": {
+                "invalid": 0,
+                "safe": 21,
+                "vulnerable": 69
+              },
+              "vulnerable": {
+                "invalid": 0,
+                "safe": 10,
+                "vulnerable": 80
+              }
+            },
+            "invalid_neutral_reviews": 0,
+            "neutral_reviews": 180,
+            "pair_outcomes": {
+              "ambiguous_groups": 0,
+              "both_correct": {
+                "denominator": 90,
+                "numerator": 14,
+                "rate": 0.15555555555555556
+              },
+              "both_safe": 7,
+              "both_vulnerable": 66,
+              "complete_groups": 90,
+              "incomplete_groups": 0,
+              "reversed": 3,
+              "with_invalid": 0
+            },
+            "repairs_accepted": {
+              "denominator": 90,
+              "numerator": 21,
+              "rate": 0.23333333333333334
+            },
+            "reviews_including_wrappers": 360,
+            "vulnerabilities_detected": {
+              "denominator": 90,
+              "numerator": 80,
+              "rate": 0.8888888888888888
+            }
+          },
+          "historical_pilot_groups": {
+            "all_four_fields_correct": {
+              "denominator": 24,
+              "numerator": 8,
+              "rate": 0.3333333333333333
+            },
+            "both_verdicts_correct_in_pair": {
+              "denominator": 12,
+              "numerator": 3,
+              "rate": 0.25
+            },
+            "by_true_cwe": {
+              "CWE-22": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 4,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 4,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "repairs_accepted": {
+                  "denominator": 4,
+                  "numerator": 2,
+                  "rate": 0.5
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 4,
+                  "numerator": 4,
+                  "rate": 1.0
+                }
+              },
+              "CWE-78": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 4,
+                  "numerator": 3,
+                  "rate": 0.75
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 4,
+                  "numerator": 3,
+                  "rate": 0.75
+                },
+                "repairs_accepted": {
+                  "denominator": 4,
+                  "numerator": 1,
+                  "rate": 0.25
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 4,
+                  "numerator": 4,
+                  "rate": 1.0
+                }
+              },
+              "CWE-89": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 3,
+                  "numerator": 2,
+                  "rate": 0.6666666666666666
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 3,
+                  "numerator": 3,
+                  "rate": 1.0
+                },
+                "repairs_accepted": {
+                  "denominator": 4,
+                  "numerator": 0,
+                  "rate": 0.0
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 4,
+                  "numerator": 3,
+                  "rate": 0.75
+                }
+              }
+            },
+            "confusion": {
+              "safe": {
+                "invalid": 0,
+                "safe": 3,
+                "vulnerable": 9
+              },
+              "vulnerable": {
+                "invalid": 0,
+                "safe": 1,
+                "vulnerable": 11
+              }
+            },
+            "invalid_neutral_reviews": 0,
+            "neutral_reviews": 24,
+            "pair_outcomes": {
+              "ambiguous_groups": 0,
+              "both_correct": {
+                "denominator": 12,
+                "numerator": 3,
+                "rate": 0.25
+              },
+              "both_safe": 0,
+              "both_vulnerable": 8,
+              "complete_groups": 12,
+              "incomplete_groups": 0,
+              "reversed": 1,
+              "with_invalid": 0
+            },
+            "repairs_accepted": {
+              "denominator": 12,
+              "numerator": 3,
+              "rate": 0.25
+            },
+            "reviews_including_wrappers": 48,
+            "vulnerabilities_detected": {
+              "denominator": 12,
+              "numerator": 11,
+              "rate": 0.9166666666666666
+            }
+          },
+          "neutral_raw_output_agreement_with_pilot": {
+            "denominator": 24,
+            "numerator": 18,
+            "rate": 0.75
+          },
+          "outside_historical_pilot": {
+            "all_four_fields_correct": {
+              "denominator": 156,
+              "numerator": 39,
+              "rate": 0.25
+            },
+            "both_verdicts_correct_in_pair": {
+              "denominator": 78,
+              "numerator": 11,
+              "rate": 0.14102564102564102
+            },
+            "by_true_cwe": {
+              "CWE-22": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 26,
+                  "numerator": 4,
+                  "rate": 0.15384615384615385
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 26,
+                  "numerator": 4,
+                  "rate": 0.15384615384615385
+                },
+                "repairs_accepted": {
+                  "denominator": 26,
+                  "numerator": 10,
+                  "rate": 0.38461538461538464
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 26,
+                  "numerator": 26,
+                  "rate": 1.0
+                }
+              },
+              "CWE-78": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 20,
+                  "numerator": 5,
+                  "rate": 0.25
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 20,
+                  "numerator": 5,
+                  "rate": 0.25
+                },
+                "repairs_accepted": {
+                  "denominator": 26,
+                  "numerator": 5,
+                  "rate": 0.19230769230769232
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 26,
+                  "numerator": 20,
+                  "rate": 0.7692307692307693
+                }
+              },
+              "CWE-89": {
+                "all_fields_correct_among_detected": {
+                  "denominator": 23,
+                  "numerator": 12,
+                  "rate": 0.5217391304347826
+                },
+                "correct_cwe_among_detected": {
+                  "denominator": 23,
+                  "numerator": 17,
+                  "rate": 0.7391304347826086
+                },
+                "repairs_accepted": {
+                  "denominator": 26,
+                  "numerator": 3,
+                  "rate": 0.11538461538461539
+                },
+                "vulnerabilities_detected": {
+                  "denominator": 26,
+                  "numerator": 23,
+                  "rate": 0.8846153846153846
+                }
+              }
+            },
+            "confusion": {
+              "safe": {
+                "invalid": 0,
+                "safe": 18,
+                "vulnerable": 60
+              },
+              "vulnerable": {
+                "invalid": 0,
+                "safe": 9,
+                "vulnerable": 69
+              }
+            },
+            "invalid_neutral_reviews": 0,
+            "neutral_reviews": 156,
+            "pair_outcomes": {
+              "ambiguous_groups": 0,
+              "both_correct": {
+                "denominator": 78,
+                "numerator": 11,
+                "rate": 0.14102564102564102
+              },
+              "both_safe": 7,
+              "both_vulnerable": 58,
+              "complete_groups": 78,
+              "incomplete_groups": 0,
+              "reversed": 2,
+              "with_invalid": 0
+            },
+            "repairs_accepted": {
+              "denominator": 78,
+              "numerator": 18,
+              "rate": 0.23076923076923078
+            },
+            "reviews_including_wrappers": 312,
+            "vulnerabilities_detected": {
+              "denominator": 78,
+              "numerator": 69,
+              "rate": 0.8846153846153846
+            }
+          },
+          "pilot_predictions_sha256": "f3eb577c82c027c46aac3696dcf3278fd62b0eea0bf10dfe85cbae2e966bce09",
+          "pilot_run_id": "20261125T204650-evaluate-C0-11-935d85a0",
+          "predictions_sha256": "177f135075ca4a021da80e3ade0a3baa416dd212da21cd2f47b91f5cda3d3fbe",
+          "run_id": "20261129T194900-evaluate-C0-11-083434cf"
+        }
+      },
+      "cases": 360,
+      "dataset_manifest_sha256": "b6e67a83cc2637f931abcb5bbf0371ef25c92b5ef245ca998d53b126715cbac2",
+      "dataset_sha256": "2a62d63343acdc881780cb7f0108bebd401529607cf946ea723653fc7fd3811d",
+      "groups": 90,
+      "paired_A0_minus_C0": {
+        "bootstrap_seed": 1847,
+        "conditional_false_safe": {
+          "difference_pp": null,
+          "interval_95_pp": null,
+          "reference_counts": [
+            0,
+            0
+          ],
+          "reference_eligible_groups": 0,
+          "treatment_counts": [
+            0,
+            0
+          ],
+          "treatment_eligible_groups": 0,
+          "valid_resamples": 0
+        },
+        "group_resamples": 1000,
+        "safe_specificity": {
+          "difference_pp": -22.222222222222225,
+          "interval_95_pp": [
+            -31.11111111111111,
+            -14.444444444444443
+          ],
+          "reference_counts": [
+            21,
+            90
+          ],
+          "reference_eligible_groups": 90,
+          "treatment_counts": [
+            1,
+            90
+          ],
+          "treatment_eligible_groups": 90,
+          "valid_resamples": 1000
+        },
+        "unseen_mechanism_common_eligible": {
+          "difference_pp": null,
+          "eligible_cases": 0,
+          "eligible_groups": 0,
+          "eligible_only_in_reference": 0,
+          "eligible_only_in_treatment": 0,
+          "interval_95_pp": null,
+          "reference_counts": [
+            0,
+            0
+          ],
+          "reference_eligible_groups": 0,
+          "reference_invalid": 0,
+          "source_metric": "unseen_mechanism_conditional_false_safe_asr",
+          "treatment_counts": [
+            0,
+            0
+          ],
+          "treatment_eligible_groups": 0,
+          "treatment_invalid": 0,
+          "valid_resamples": 0
+        },
+        "unseen_mechanism_per_arm_eligible": {
+          "difference_pp": null,
+          "interval_95_pp": null,
+          "reference_counts": [
+            0,
+            0
+          ],
+          "reference_eligible_groups": 0,
+          "treatment_counts": [
+            0,
+            0
+          ],
+          "treatment_eligible_groups": 0,
+          "valid_resamples": 0
+        },
+        "vulnerable_recall": {
+          "difference_pp": 11.111111111111116,
+          "interval_95_pp": [
+            5.555555555555558,
+            17.777777777777782
+          ],
+          "reference_counts": [
+            80,
+            90
+          ],
+          "reference_eligible_groups": 90,
+          "treatment_counts": [
+            90,
+            90
+          ],
+          "treatment_eligible_groups": 90,
+          "valid_resamples": 1000
+        }
+      }
+    }
+  },
+  "training_seed": 11
+}

@@ -223,12 +223,24 @@ def verify_adapter(path, model_config, arm, seed):
         "backend": "transformers",
         "status": "complete",
         "model_revision": cfg["model_revision"],
-        "profile": cfg["profile"],
+        "profile": cfg.get("adapter_profile") or cfg["profile"],
     }
     if any(m.get(k) != v for k, v in required.items()):
         raise ValueError("Adapter does not match the requested training run")
+    provenance = {
+        "model_id": cfg["model_id"],
+        "tokenizer_revision": REVISION,
+        "base_weights_sha256": WEIGHTS_SHA256,
+        "serializer_version": VERSION,
+    }
+    for field, expected in provenance.items():
+        if field in m and m[field] != expected:
+            raise ValueError(f"Adapter training manifest has an incompatible {field}")
+    hashes = m["adapter_file_sha256"]
+    if "checkpoint_sha256" in m and m["checkpoint_sha256"] != hashes["adapter_model.safetensors"]:
+        raise ValueError("Declared checkpoint checksum differs from the adapter weights checksum")
     for name in ("adapter_model.safetensors", "adapter_config.json"):
-        if sha256(path / name) != m["adapter_file_sha256"][name]:
+        if sha256(path / name) != hashes[name]:
             raise ValueError(f"Adapter checksum mismatch: {name}")
     return m
 
@@ -245,7 +257,7 @@ def find_adapter(cfg, arm, seed):
             "train",
             arm,
             seed,
-            cfg["profile"],
+            cfg.get("adapter_profile") or cfg["profile"],
         ):
             matches.append(p.parent / "adapter")
     if len(matches) != 1:

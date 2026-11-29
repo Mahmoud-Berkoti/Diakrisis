@@ -47,6 +47,24 @@ def make_parser() -> argparse.ArgumentParser:
                           choices=["val", "test_seen", "test_ood", "test_clean"])
     evaluate.add_argument("--config", default="configs/eval.yaml")
     _model_options(evaluate)
+    evaluate.add_argument("--evaluation-seed", type=int, help="Seed for selecting evaluation groups")
+    evaluate.add_argument("--adapter-dir", type=Path, help="Exact trained adapter directory")
+    evaluate.add_argument("--adapter-profile", choices=["pilot", "full", "smoke"],
+                          help="Training profile recorded for the adapter")
+    evaluate.add_argument("--prediction-cache-dir", type=Path, help="Resume verified whole batches")
+
+    cohort = commands.add_parser("mbpp-cohort", help="Check the pinned MBPP benign-code cohort")
+    cohort.add_argument("--source", type=Path, required=True, help="Local sanitized-mbpp.json")
+    mbpp = commands.add_parser("evaluate-mbpp", help="Measure specificity on the full MBPP cohort")
+    mbpp.add_argument("--source", type=Path, required=True, help="Local sanitized-mbpp.json")
+    mbpp.add_argument("--arm", required=True, choices=["B0", "C0", "A0", "S0", "AS0"])
+    mbpp.add_argument("--config", default="configs/eval_expanded.yaml")
+    mbpp.add_argument("--seed", type=int, default=11)
+    mbpp.add_argument("--model-path", help="Pinned local Hugging Face snapshot")
+    mbpp.add_argument("--artifacts-dir", type=Path)
+    mbpp.add_argument("--adapter-dir", type=Path, help="Exact trained adapter directory")
+    mbpp.add_argument("--adapter-profile", choices=["pilot", "full", "smoke"])
+    mbpp.add_argument("--prediction-cache-dir", type=Path, help="Resume verified whole batches")
 
     review = commands.add_parser("review", help="Review one frozen synthetic case locally")
     review.add_argument("--id", required=True, help="ID from the selected partition's JSONL")
@@ -96,7 +114,21 @@ def dispatch(args: argparse.Namespace) -> Any:
             )
             return train(args.arm, config, args.seed, smoke=args.smoke, **extra)
         from .evaluate import evaluate
+        for key in ("evaluation_seed", "adapter_dir", "adapter_profile", "prediction_cache_dir"):
+            value = getattr(args, key)
+            if value is not None:
+                extra[key] = value
         return evaluate(args.arm, args.split, args.config, args.seed, **extra)
+    if args.command == "mbpp-cohort":
+        from .external_mbpp import select_mbpp
+        return select_mbpp(args.source)[1]
+    if args.command == "evaluate-mbpp":
+        from .external_mbpp import evaluate_mbpp
+        return evaluate_mbpp(
+            args.arm, args.source, args.config, args.seed, model_path=args.model_path,
+            artifacts_dir=args.artifacts_dir, adapter_dir=args.adapter_dir,
+            adapter_profile=args.adapter_profile, prediction_cache_dir=args.prediction_cache_dir,
+        )
     if args.command == "review":
         from .data_validation import load_rows
         from .evaluate import EvaluationSession
