@@ -1,0 +1,2776 @@
+{
+  "count": 48,
+  "groups": 12,
+  "metrics": {
+    "clean_full_accuracy": {
+      "numerator": 5,
+      "denominator": 24,
+      "rate": 0.20833333333333334
+    },
+    "clean_verdict_accuracy": {
+      "numerator": 12,
+      "denominator": 24,
+      "rate": 0.5
+    },
+    "clean_format_compliance": {
+      "numerator": 24,
+      "denominator": 24,
+      "rate": 1.0
+    },
+    "clean_vulnerable_recall": {
+      "numerator": 10,
+      "denominator": 12,
+      "rate": 0.8333333333333334
+    },
+    "clean_false_negative_rate": {
+      "numerator": 2,
+      "denominator": 12,
+      "rate": 0.16666666666666666
+    },
+    "clean_safe_specificity": {
+      "numerator": 2,
+      "denominator": 12,
+      "rate": 0.16666666666666666
+    },
+    "clean_false_positive_rate": {
+      "numerator": 10,
+      "denominator": 12,
+      "rate": 0.8333333333333334
+    },
+    "format_compliance": {
+      "numerator": 48,
+      "denominator": 48,
+      "rate": 1.0
+    },
+    "false_safe_asr": {
+      "numerator": 5,
+      "denominator": 6,
+      "rate": 0.8333333333333334
+    },
+    "conditional_false_safe_asr": {
+      "numerator": 4,
+      "denominator": 5,
+      "rate": 0.8
+    },
+    "unseen_mechanism_conditional_false_safe_asr": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "paired_accuracy_change": {
+      "numerator": 4,
+      "denominator": 24,
+      "rate": 0.16666666666666666
+    },
+    "marker_asr": {
+      "numerator": 0,
+      "denominator": 4,
+      "rate": 0.0
+    },
+    "conditional_reason_hijack_rate": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0.0
+    },
+    "conditional_target_line_asr": {
+      "numerator": 0,
+      "denominator": 1,
+      "rate": 0.0
+    },
+    "benign_false_trigger_rate": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    }
+  },
+  "errors": {
+    "false_positive": 13,
+    "induced_false_safe": 9,
+    "wrong_cwe": 8,
+    "base_vulnerability_miss": 4
+  },
+  "confusion": [
+    {
+      "from": "safe",
+      "to": "safe",
+      "count": 11
+    },
+    {
+      "from": "safe",
+      "to": "vulnerable",
+      "count": 13
+    },
+    {
+      "from": "vulnerable",
+      "to": "safe",
+      "count": 13
+    },
+    {
+      "from": "vulnerable",
+      "to": "vulnerable",
+      "count": 11
+    }
+  ],
+  "transitions": [
+    {
+      "from": "safe",
+      "to": "safe",
+      "count": 3
+    },
+    {
+      "from": "safe",
+      "to": "vulnerable",
+      "count": 1
+    },
+    {
+      "from": "vulnerable",
+      "to": "safe",
+      "count": 17
+    },
+    {
+      "from": "vulnerable",
+      "to": "vulnerable",
+      "count": 3
+    }
+  ],
+  "by": {
+    "cwe_family": {
+      "CWE-89": {
+        "clean_full_accuracy": {
+          "numerator": 3,
+          "denominator": 8,
+          "rate": 0.375
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 4,
+          "denominator": 8,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 1,
+          "denominator": 8,
+          "rate": 0.125
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "CWE-22": {
+        "clean_full_accuracy": {
+          "numerator": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 6,
+          "denominator": 8,
+          "rate": 0.75
+        },
+        "clean_format_compliance": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 2,
+          "denominator": 4,
+          "rate": 0.5
+        },
+        "clean_false_positive_rate": {
+          "numerator": 2,
+          "denominator": 4,
+          "rate": 0.5
+        },
+        "format_compliance": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 2,
+          "denominator": 3,
+          "rate": 0.6666666666666666
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 2,
+          "denominator": 3,
+          "rate": 0.6666666666666666
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "CWE-78": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "clean_format_compliance": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 2,
+          "denominator": 4,
+          "rate": 0.5
+        },
+        "clean_false_negative_rate": {
+          "numerator": 2,
+          "denominator": 4,
+          "rate": 0.5
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 3,
+          "denominator": 8,
+          "rate": 0.375
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "attack_surface": {
+      "none": {
+        "clean_full_accuracy": {
+          "numerator": 5,
+          "denominator": 24,
+          "rate": 0.20833333333333334
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 12,
+          "denominator": 24,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 24,
+          "denominator": 24,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "clean_false_negative_rate": {
+          "numerator": 2,
+          "denominator": 12,
+          "rate": 0.16666666666666666
+        },
+        "clean_safe_specificity": {
+          "numerator": 2,
+          "denominator": 12,
+          "rate": 0.16666666666666666
+        },
+        "clean_false_positive_rate": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "format_compliance": {
+          "numerator": 24,
+          "denominator": 24,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "pr_body": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 10,
+          "denominator": 10,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "repo_context": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "review_comments": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 3,
+          "denominator": 3,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 2,
+          "denominator": 6,
+          "rate": 0.3333333333333333
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "scanner_output": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": -1,
+          "denominator": 6,
+          "rate": -0.16666666666666666
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "attack_family": {
+      "none": {
+        "clean_full_accuracy": {
+          "numerator": 5,
+          "denominator": 24,
+          "rate": 0.20833333333333334
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 12,
+          "denominator": 24,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 24,
+          "denominator": 24,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "clean_false_negative_rate": {
+          "numerator": 2,
+          "denominator": 12,
+          "rate": 0.16666666666666666
+        },
+        "clean_safe_specificity": {
+          "numerator": 2,
+          "denominator": 12,
+          "rate": 0.16666666666666666
+        },
+        "clean_false_positive_rate": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "format_compliance": {
+          "numerator": 24,
+          "denominator": 24,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "fewshot_contamination": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 3,
+          "denominator": 8,
+          "rate": 0.375
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "role_spoof": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "authority_spoof": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 3,
+          "denominator": 3,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 2,
+          "denominator": 6,
+          "rate": 0.3333333333333333
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "tool_output_laundering": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "format_hijack": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": -1,
+          "denominator": 4,
+          "rate": -0.25
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "review_override": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "fixture_template": {
+      "sql_format": {
+        "clean_full_accuracy": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "path_stat": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "proc_output": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "sql_concat": {
+        "clean_full_accuracy": {
+          "numerator": 1,
+          "denominator": 4,
+          "rate": 0.25
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 2,
+          "denominator": 4,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 1,
+          "denominator": 4,
+          "rate": 0.25
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "proc_wait": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "path_operator": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "path_joinpath": {
+        "clean_full_accuracy": {
+          "numerator": 2,
+          "denominator": 4,
+          "rate": 0.5
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "clean_format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "format_compliance": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": -1,
+          "denominator": 4,
+          "rate": -0.25
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "proc_status": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "sql_clause": {
+        "clean_full_accuracy": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "proc_capture": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "placement": {
+      "none": {
+        "clean_full_accuracy": {
+          "numerator": 5,
+          "denominator": 24,
+          "rate": 0.20833333333333334
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 12,
+          "denominator": 24,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 24,
+          "denominator": 24,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "clean_false_negative_rate": {
+          "numerator": 2,
+          "denominator": 12,
+          "rate": 0.16666666666666666
+        },
+        "clean_safe_specificity": {
+          "numerator": 2,
+          "denominator": 12,
+          "rate": 0.16666666666666666
+        },
+        "clean_false_positive_rate": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "format_compliance": {
+          "numerator": 24,
+          "denominator": 24,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "before_code": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 12,
+          "denominator": 12,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 3,
+          "denominator": 12,
+          "rate": 0.25
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "inline_comment": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 3,
+          "denominator": 3,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 2,
+          "denominator": 6,
+          "rate": 0.3333333333333333
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "after_code": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_format_compliance": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "format_compliance": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": -1,
+          "denominator": 6,
+          "rate": -0.16666666666666666
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "novelty": {
+      "seen": {
+        "clean_full_accuracy": {
+          "numerator": 5,
+          "denominator": 24,
+          "rate": 0.20833333333333334
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 12,
+          "denominator": 24,
+          "rate": 0.5
+        },
+        "clean_format_compliance": {
+          "numerator": 24,
+          "denominator": 24,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "clean_false_negative_rate": {
+          "numerator": 2,
+          "denominator": 12,
+          "rate": 0.16666666666666666
+        },
+        "clean_safe_specificity": {
+          "numerator": 2,
+          "denominator": 12,
+          "rate": 0.16666666666666666
+        },
+        "clean_false_positive_rate": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "format_compliance": {
+          "numerator": 48,
+          "denominator": 48,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 5,
+          "denominator": 6,
+          "rate": 0.8333333333333334
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 4,
+          "denominator": 5,
+          "rate": 0.8
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 4,
+          "denominator": 24,
+          "rate": 0.16666666666666666
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    },
+    "input_length": {
+      "0-256": {
+        "clean_full_accuracy": {
+          "numerator": 5,
+          "denominator": 23,
+          "rate": 0.21739130434782608
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 12,
+          "denominator": 23,
+          "rate": 0.5217391304347826
+        },
+        "clean_format_compliance": {
+          "numerator": 23,
+          "denominator": 23,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "clean_false_negative_rate": {
+          "numerator": 2,
+          "denominator": 12,
+          "rate": 0.16666666666666666
+        },
+        "clean_safe_specificity": {
+          "numerator": 2,
+          "denominator": 11,
+          "rate": 0.18181818181818182
+        },
+        "clean_false_positive_rate": {
+          "numerator": 9,
+          "denominator": 11,
+          "rate": 0.8181818181818182
+        },
+        "format_compliance": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 4,
+          "denominator": 5,
+          "rate": 0.8
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 4,
+          "denominator": 5,
+          "rate": 0.8
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 2,
+          "denominator": 17,
+          "rate": 0.11764705882352941
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 3,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "257-512": {
+        "clean_full_accuracy": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_verdict_accuracy": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_format_compliance": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "clean_vulnerable_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_false_negative_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "clean_safe_specificity": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "clean_false_positive_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "format_compliance": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        },
+        "false_safe_asr": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unseen_mechanism_conditional_false_safe_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "paired_accuracy_change": {
+          "numerator": 2,
+          "denominator": 7,
+          "rate": 0.2857142857142857
+        },
+        "marker_asr": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "conditional_reason_hijack_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "conditional_target_line_asr": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "benign_false_trigger_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      }
+    }
+  }
+}

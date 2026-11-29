@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diakrisis"
+version = "0.1.0"
+description = "Reproducible defensive fine-tuning experiments for local code review"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "pydantic==2.11.7",
+    "PyYAML==6.0.2",
+    "numpy==2.2.6",
+    "matplotlib==3.10.3",
+    "pandas==2.2.3",
+    "scikit-learn==1.6.1",
+    "scipy==1.15.3",
+]
+
+[project.optional-dependencies]
+ml = [
+    "torch==2.7.1",
+    "transformers==4.52.4",
+    "datasets==3.6.0",
+    "peft==0.15.2",
+    "trl==0.18.2",
+    "accelerate==1.7.0",
+    "tokenizers==0.21.1",
+    "safetensors==0.5.3",
+    "huggingface-hub==0.32.4",
+]
+cpu = ["diakrisis[ml]", "torch==2.7.1+cpu ; sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+cuda = ["diakrisis[ml]", "torch==2.7.1+cu126 ; sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[dependency-groups]
+dev = ["pytest==8.4.2", "ruff==0.12.12", "mypy==1.18.2", "types-PyYAML==6.0.12.20250822"]
+
+[project.scripts]
+diakrisis = "code_review_security.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+conflicts = [[{extra = "cuda"}, {extra = "cpu"}]]
+
+[tool.uv.sources]
+torch = [
+    {index = "pytorch-cpu", extra = "cpu", marker = "sys_platform == 'linux' and platform_machine == 'x86_64'"},
+    {index = "pytorch-cuda", extra = "cuda", marker = "sys_platform == 'linux' and platform_machine == 'x86_64'"},
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cuda"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.mypy]
+python_version = "3.11"
+check_untyped_defs = true
+ignore_missing_imports = true
+follow_imports = "silent"

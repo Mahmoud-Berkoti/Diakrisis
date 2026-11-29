@@ -1,0 +1,8 @@
+epochs: 2
+microbatch: 1
+accumulation: 4
+learning_rate: 0.0002
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.05
+attack_fraction: 0.5

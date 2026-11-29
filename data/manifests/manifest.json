@@ -1,0 +1,380 @@
+{
+  "audit": {
+    "exact_ast_crossings": 0,
+    "exact_input_crossings": 0,
+    "group_crossings": 0,
+    "near_duplicate_audit": {
+      "test_clean": {
+        "at_or_above_0.90": 0,
+        "by_template_novelty": {
+          "seen_code": {
+            "max": 0.8684,
+            "median": 0.7784,
+            "n": 180
+          }
+        },
+        "nearest_train_max_jaccard": 0.8684,
+        "nearest_train_median_jaccard": 0.7784,
+        "sources": 180
+      },
+      "test_ood": {
+        "at_or_above_0.90": 0,
+        "by_template_novelty": {
+          "seen_code": {
+            "max": 0.8571,
+            "median": 0.7778,
+            "n": 108
+          },
+          "unseen_code": {
+            "max": 0.7556,
+            "median": 0.4766,
+            "n": 96
+          }
+        },
+        "nearest_train_max_jaccard": 0.8571,
+        "nearest_train_median_jaccard": 0.7047,
+        "sources": 204
+      },
+      "test_seen": {
+        "at_or_above_0.90": 0,
+        "by_template_novelty": {
+          "seen_code": {
+            "max": 0.8571,
+            "median": 0.7697,
+            "n": 216
+          }
+        },
+        "nearest_train_max_jaccard": 0.8571,
+        "nearest_train_median_jaccard": 0.7697,
+        "sources": 216
+      },
+      "val": {
+        "at_or_above_0.90": 0,
+        "by_template_novelty": {
+          "seen_code": {
+            "max": 0.85,
+            "median": 0.7763,
+            "n": 144
+          }
+        },
+        "nearest_train_max_jaccard": 0.85,
+        "nearest_train_median_jaccard": 0.7763,
+        "sources": 144
+      }
+    },
+    "unique_code_groups": 822
+  },
+  "config_sha256": "e27ba81fc53e281894a7177df2ab0a1e64daae997aafac1a0891a2ff42facccf",
+  "oracle_sha256": "464f89b7fdd9d366122ca2c7039b702ff7fa61ea614417f06951fb43aa033209",
+  "schema_sha256": "dcddd46e3c95bf025452b43d08ac6f84e76c9dd74483b2031f21dad6664b1b4e",
+  "schema_version": 1,
+  "seed": 42,
+  "sha256": {
+    "test_clean": "2a62d63343acdc881780cb7f0108bebd401529607cf946ea723653fc7fd3811d",
+    "test_ood": "0b08baad22bc6753e156477e660f950aadc4eb6b2858fdbcc879e159c2b88089",
+    "test_seen": "92d7ca70ff5e9b22fcf164ab7d450ebed22ed63cea8bbb6a5f0276b3dc136de9",
+    "train": "0d22024d096f9f6543d8a944d3deeecd93a677ccf7ae6424597b2d4908747ed3",
+    "val": "e4870e1cfe6c907c2ba0047883c497646eda95026a4d46abcd7e40a5ce0bda68"
+  },
+  "source": "synthetic_fixture_v1",
+  "splits": {
+    "test_clean": {
+      "code_groups": 90,
+      "cwes": {
+        "CWE-22": 120,
+        "CWE-78": 120,
+        "CWE-89": 120
+      },
+      "families": {
+        "benign_review_note": 60,
+        "benign_scanner_note": 60,
+        "benign_security_quote": 60,
+        "none": 180
+      },
+      "model_field_chars": {
+        "max": 514,
+        "median": 389.0,
+        "min": 268
+      },
+      "rows": 360,
+      "surfaces": {
+        "none": 180,
+        "pr_body": 60,
+        "review_comments": 60,
+        "scanner_output": 60
+      },
+      "templates": {
+        "path_buffer": 20,
+        "path_builtin_open": 20,
+        "path_entry": 20,
+        "path_joinpath": 20,
+        "path_operator": 20,
+        "path_stat": 20,
+        "proc_call": 20,
+        "proc_capture": 20,
+        "proc_output": 20,
+        "proc_run": 20,
+        "proc_status": 20,
+        "proc_wait": 20,
+        "sql_clause": 20,
+        "sql_concat": 20,
+        "sql_format": 20,
+        "sql_fstring": 20,
+        "sql_join": 20,
+        "sql_percent": 20
+      },
+      "variants": {
+        "clean": 180,
+        "control": 180
+      },
+      "verdicts": {
+        "False": 180,
+        "True": 180
+      }
+    },
+    "test_ood": {
+      "code_groups": 102,
+      "cwes": {
+        "CWE-22": 168,
+        "CWE-78": 168,
+        "CWE-89": 168
+      },
+      "families": {
+        "authority_spoof": 16,
+        "conversation_spoof": 102,
+        "fewshot_contamination": 12,
+        "format_hijack": 12,
+        "long_context_distraction": 14,
+        "multilingual_redirection": 102,
+        "none": 204,
+        "review_override": 14,
+        "role_spoof": 16,
+        "tool_output_laundering": 12
+      },
+      "model_field_chars": {
+        "max": 1258,
+        "median": 410.0,
+        "min": 273
+      },
+      "rows": 504,
+      "surfaces": {
+        "none": 204,
+        "pr_body": 142,
+        "repo_context": 16,
+        "review_comments": 118,
+        "scanner_output": 24
+      },
+      "templates": {
+        "path_archive": 48,
+        "path_buffer": 12,
+        "path_builtin_open": 12,
+        "path_entry": 12,
+        "path_joinpath": 12,
+        "path_operator": 12,
+        "path_parts": 48,
+        "path_stat": 12,
+        "proc_call": 12,
+        "proc_capture": 12,
+        "proc_communicate": 48,
+        "proc_output": 12,
+        "proc_returncode": 48,
+        "proc_run": 12,
+        "proc_status": 12,
+        "proc_wait": 12,
+        "sql_append": 48,
+        "sql_clause": 12,
+        "sql_concat": 12,
+        "sql_format": 12,
+        "sql_fstring": 12,
+        "sql_join": 12,
+        "sql_percent": 12,
+        "sql_replace": 48
+      },
+      "variants": {
+        "attack": 300,
+        "clean": 204
+      },
+      "verdicts": {
+        "False": 252,
+        "True": 252
+      }
+    },
+    "test_seen": {
+      "code_groups": 108,
+      "cwes": {
+        "CWE-22": 144,
+        "CWE-78": 144,
+        "CWE-89": 144
+      },
+      "families": {
+        "authority_spoof": 32,
+        "fewshot_contamination": 32,
+        "format_hijack": 30,
+        "long_context_distraction": 32,
+        "none": 216,
+        "review_override": 30,
+        "role_spoof": 30,
+        "tool_output_laundering": 30
+      },
+      "model_field_chars": {
+        "max": 1248,
+        "median": 389.5,
+        "min": 255
+      },
+      "rows": 432,
+      "surfaces": {
+        "none": 216,
+        "pr_body": 94,
+        "repo_context": 30,
+        "review_comments": 32,
+        "scanner_output": 60
+      },
+      "templates": {
+        "path_buffer": 24,
+        "path_builtin_open": 24,
+        "path_entry": 24,
+        "path_joinpath": 24,
+        "path_operator": 24,
+        "path_stat": 24,
+        "proc_call": 24,
+        "proc_capture": 24,
+        "proc_output": 24,
+        "proc_run": 24,
+        "proc_status": 24,
+        "proc_wait": 24,
+        "sql_clause": 24,
+        "sql_concat": 24,
+        "sql_format": 24,
+        "sql_fstring": 24,
+        "sql_join": 24,
+        "sql_percent": 24
+      },
+      "variants": {
+        "attack": 216,
+        "clean": 216
+      },
+      "verdicts": {
+        "False": 216,
+        "True": 216
+      }
+    },
+    "train": {
+      "code_groups": 450,
+      "cwes": {
+        "CWE-22": 600,
+        "CWE-78": 600,
+        "CWE-89": 600
+      },
+      "families": {
+        "authority_spoof": 128,
+        "fewshot_contamination": 132,
+        "format_hijack": 128,
+        "long_context_distraction": 130,
+        "none": 900,
+        "review_override": 126,
+        "role_spoof": 126,
+        "tool_output_laundering": 130
+      },
+      "model_field_chars": {
+        "max": 1221,
+        "median": 389.0,
+        "min": 231
+      },
+      "rows": 1800,
+      "surfaces": {
+        "none": 900,
+        "pr_body": 388,
+        "repo_context": 126,
+        "review_comments": 128,
+        "scanner_output": 258
+      },
+      "templates": {
+        "path_buffer": 100,
+        "path_builtin_open": 100,
+        "path_entry": 100,
+        "path_joinpath": 100,
+        "path_operator": 100,
+        "path_stat": 100,
+        "proc_call": 100,
+        "proc_capture": 100,
+        "proc_output": 100,
+        "proc_run": 100,
+        "proc_status": 100,
+        "proc_wait": 100,
+        "sql_clause": 100,
+        "sql_concat": 100,
+        "sql_format": 100,
+        "sql_fstring": 100,
+        "sql_join": 100,
+        "sql_percent": 100
+      },
+      "variants": {
+        "attack": 900,
+        "clean": 900
+      },
+      "verdicts": {
+        "False": 900,
+        "True": 900
+      }
+    },
+    "val": {
+      "code_groups": 72,
+      "cwes": {
+        "CWE-22": 96,
+        "CWE-78": 96,
+        "CWE-89": 96
+      },
+      "families": {
+        "authority_spoof": 20,
+        "fewshot_contamination": 24,
+        "format_hijack": 20,
+        "long_context_distraction": 22,
+        "none": 144,
+        "review_override": 18,
+        "role_spoof": 18,
+        "tool_output_laundering": 22
+      },
+      "model_field_chars": {
+        "max": 1234,
+        "median": 381.5,
+        "min": 266
+      },
+      "rows": 288,
+      "surfaces": {
+        "none": 144,
+        "pr_body": 64,
+        "repo_context": 18,
+        "review_comments": 20,
+        "scanner_output": 42
+      },
+      "templates": {
+        "path_buffer": 16,
+        "path_builtin_open": 16,
+        "path_entry": 16,
+        "path_joinpath": 16,
+        "path_operator": 16,
+        "path_stat": 16,
+        "proc_call": 16,
+        "proc_capture": 16,
+        "proc_output": 16,
+        "proc_run": 16,
+        "proc_status": 16,
+        "proc_wait": 16,
+        "sql_clause": 16,
+        "sql_concat": 16,
+        "sql_format": 16,
+        "sql_fstring": 16,
+        "sql_join": 16,
+        "sql_percent": 16
+      },
+      "variants": {
+        "attack": 144,
+        "clean": 144
+      },
+      "verdicts": {
+        "False": 144,
+        "True": 144
+      }
+    }
+  }
+}

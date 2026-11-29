@@ -1,0 +1,2 @@
+inference_batch_size: 4
+max_new_tokens: 80

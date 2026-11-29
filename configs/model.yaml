@@ -1,0 +1,13 @@
+model_id: Qwen/Qwen2.5-0.5B-Instruct
+model_revision: 7ae557604adf67be50417f59c2c2f167def9a775
+model_license: Apache-2.0
+local_files_only: true
+device: auto
+cpu_threads: 4
+cpu_precision: bfloat16
+max_length: 1536
+max_new_tokens: 80
+inference_batch_size: 4
+data_dir: data/synthetic
+artifacts_dir: artifacts
+profile: full
